@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/em4nu3i69dll?tab=followers"><img src="./assets/seguidores.svg?v=ee3bbe1a1c2b" alt="Seguidores en GitHub"></a>
+  <a href="https://github.com/em4nu3i69dll?tab=followers"><img src="./assets/seguidores.svg?v=d1d2b2683c99" alt="Seguidores en GitHub"></a>
   <a href="https://github.com/em4nu3i69dll?tab=repositories"><img src="./assets/estrellas.svg?v=e8ae1dfc1fe1" alt="Estrellas recibidas en GitHub"></a>
 </p>
 <p align="center">
@@ -191,7 +191,7 @@ Referencias oficiales de trabajo y aprendizaje. Incluye herramientas actuales y 
 ## GitHub
 
 <p align="center">
-  <img src="./assets/github.svg?v=a0eebc4b88f4" alt="Estadísticas de GitHub" width="49%">
+  <img src="./assets/github.svg?v=96fd98dc4946" alt="Estadísticas de GitHub" width="49%">
   <img src="./assets/lenguajes.svg?v=1add9a86d842" alt="Lenguajes más utilizados" width="49%">
 </p>
 
