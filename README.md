@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/em4nu3i69dll?tab=followers"><img src="./assets/seguidores.svg?v=d1d2b2683c99" alt="Seguidores en GitHub"></a>
+  <a href="https://github.com/em4nu3i69dll?tab=followers"><img src="./assets/seguidores.svg?v=1e883aef6c3b" alt="Seguidores en GitHub"></a>
   <a href="https://github.com/em4nu3i69dll?tab=repositories"><img src="./assets/estrellas.svg?v=e8ae1dfc1fe1" alt="Estrellas recibidas en GitHub"></a>
 </p>
 <p align="center">
@@ -191,10 +191,10 @@ Referencias oficiales de trabajo y aprendizaje. Incluye herramientas actuales y 
 ## GitHub
 
 <p align="center">
-  <img src="./assets/github.svg?v=b820b83a5c88" alt="Estadísticas de GitHub" width="49%">
+  <img src="./assets/github.svg?v=d9e30c9c24db" alt="Estadísticas de GitHub" width="49%">
   <img src="./assets/lenguajes.svg?v=1add9a86d842" alt="Lenguajes más utilizados" width="49%">
 </p>
 
 <p align="center">
-  <img src="./assets/racha.svg?v=670a637e3249" alt="Contribuciones totales, racha actual y racha más larga" width="75%">
+  <img src="./assets/racha.svg?v=8416d4951f6f" alt="Contribuciones totales, racha actual y racha más larga" width="75%">
 </p>
