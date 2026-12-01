@@ -1,4 +1,4 @@
-<h1 align="center">Emanuel Duarte</h1>
+<h1 align="center">Emanuel Nazareno Duarte (EM4NU3L69dll)</h1>
 
 <p align="center">
   <strong>Desarrollo full stack · Infraestructura de IA · Automatización</strong><br>
@@ -198,3 +198,7 @@ Referencias oficiales de trabajo y aprendizaje. Incluye herramientas actuales y 
 <p align="center">
   <img src="./assets/racha.svg?v=8416d4951f6f" alt="Contribuciones totales, racha actual y racha más larga" width="75%">
 </p>
+
+## Autoría y derechos
+
+Desarrollo propio de **Emanuel Nazareno Duarte (EM4NU3L69dll)**. Todos los derechos reservados. [Alcance y condiciones](AUTORIA.md).
