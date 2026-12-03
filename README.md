@@ -191,12 +191,12 @@ Referencias oficiales de trabajo y aprendizaje. Incluye herramientas actuales y 
 ## GitHub
 
 <p align="center">
-  <img src="./assets/github.svg?v=125a8722a4d8" alt="Estadísticas de GitHub" width="49%">
+  <img src="./assets/github.svg?v=35ec6fb651de" alt="Estadísticas de GitHub" width="49%">
   <img src="./assets/lenguajes.svg?v=8402c774abdd" alt="Lenguajes más utilizados" width="49%">
 </p>
 
 <p align="center">
-  <img src="./assets/racha.svg?v=28f7aa450a03" alt="Contribuciones totales, racha actual y racha más larga" width="75%">
+  <img src="./assets/racha.svg?v=087858d97f4c" alt="Contribuciones totales, racha actual y racha más larga" width="75%">
 </p>
 
 ## Autoría y derechos
