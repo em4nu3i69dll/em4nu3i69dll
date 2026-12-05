@@ -11,10 +11,6 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/em4nu3i69dll?tab=followers"><img src="./assets/seguidores.svg?v=1e883aef6c3b" alt="Seguidores en GitHub"></a>
-  <a href="https://github.com/em4nu3i69dll?tab=repositories"><img src="./assets/estrellas.svg?v=e8ae1dfc1fe1" alt="Estrellas recibidas en GitHub"></a>
-</p>
-<p align="center">
   <a href="https://em4nu3l69dll.dev/"><img src="./assets/enlace-portafolio.svg" alt="Ver mi portafolio" height="34"></a>
   <a href="https://github.com/em4nu3i69dll?tab=repositories"><img src="./assets/enlace-repositorios.svg" alt="Explorar mis repositorios" height="34"></a>
   <a href="https://discord.com/users/935707222300852274"><img src="./assets/enlace-discord.svg" alt="Discord personal: em4nu3l69dll" height="34"></a>
