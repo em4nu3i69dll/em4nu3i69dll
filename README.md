@@ -195,6 +195,3 @@ Referencias oficiales de trabajo y aprendizaje. Incluye herramientas actuales y 
   <img src="./assets/racha.svg?v=f84d15e21b09" alt="Contribuciones totales, racha actual y racha más larga" width="75%">
 </p>
 
-## Autoría y derechos
-
-Desarrollo propio de **Emanuel Nazareno Duarte (EM4NU3L69dll)**. Todos los derechos reservados. [Alcance y condiciones](AUTORIA.md).
